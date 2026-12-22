@@ -280,7 +280,7 @@ canvas.wwa-canvas {
   text-align: left;
   padding: 0 4px;
   font-weight: bold;
-  background-color: red;
+  background-color: black;
   color: white;
 }
 #wwa-cover > #version {
